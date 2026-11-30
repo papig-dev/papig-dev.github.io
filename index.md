@@ -1,7 +1,7 @@
 ---
 layout: default
-title: papig — 직접 만든 iPhone 앱
-description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습관 챌린지 KeepStreak, 주유 차계부 차곡로그까지. papig이 직접 만든 iPhone 앱을 소개하고 지원합니다.
+title: papig — 직접 만든 iPhone·Mac 앱
+description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습관 챌린지 KeepStreak, 주유 차계부 차곡로그, 맥 만화 뷰어 쪽뷰와 런처 휙까지. papig이 직접 만든 앱을 소개하고 지원합니다.
 ---
 
 # papig  
@@ -14,13 +14,17 @@ description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습�
 
 직접 만든 앱들입니다.
 
-<div class="app-grid">
+### iPhone
 
-  <div class="app-card">
-    <a class="app-card-link" href="/blog/riffle/">
-      <div class="app-icon"><img src="/assets/images/riffle-icon.jpg" alt="Riffle 앱 아이콘"></div>
-      <h3 class="app-name">Riffle</h3>
-      <p class="app-desc">곡이 바뀔 때마다 노래 제목을 음성으로 읽어줘, 들으면서 자연스럽게 노래를 익히는 음악 플레이어. 이제 음악을 끊지 않는 걷기·러닝 동반자까지.</p>
+<div class="app-list">
+
+  <div class="app-row">
+    <a class="app-row-link" href="/blog/riffle/">
+      <img class="app-row-icon" src="/assets/images/riffle-icon.jpg" alt="Riffle 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">Riffle</span>
+        <span class="app-desc">곡이 바뀔 때마다 노래 제목을 음성으로 읽어줘, 들으면서 자연스럽게 노래를 익히는 음악 플레이어. 이제 음악을 끊지 않는 걷기·러닝 동반자까지.</span>
+      </span>
     </a>
     <div class="app-actions">
       <a class="app-store-link" href="https://apps.apple.com/app/riffle/id6759858871" target="_blank">App Store</a>
@@ -28,11 +32,13 @@ description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습�
     </div>
   </div>
 
-  <div class="app-card">
-    <a class="app-card-link" href="/blog/expensecal/">
-      <div class="app-icon"><img src="/assets/images/expensecal-icon.jpg" alt="지출달력 앱 아이콘"></div>
-      <h3 class="app-name">지출달력</h3>
-      <p class="app-desc">이번 달 나갈 지출을 달력에 미리 올려두고, 예정대로 잘 나갔는지 한눈에 확인하는 월간 지출 관리</p>
+  <div class="app-row">
+    <a class="app-row-link" href="/blog/expensecal/">
+      <img class="app-row-icon" src="/assets/images/expensecal-icon.jpg" alt="지출달력 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">지출달력</span>
+        <span class="app-desc">이번 달 나갈 지출을 달력에 미리 올려두고, 예정대로 잘 나갔는지 한눈에 확인하는 월간 지출 관리</span>
+      </span>
     </a>
     <div class="app-actions">
       <a class="app-store-link" href="https://apps.apple.com/kr/app/%EC%A7%80%EC%B6%9C%EB%8B%AC%EB%A0%A5/id6751044457" target="_blank">App Store</a>
@@ -40,11 +46,13 @@ description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습�
     </div>
   </div>
 
-  <div class="app-card">
-    <a class="app-card-link" href="/blog/keepstreak/">
-      <div class="app-icon"><img src="/assets/images/keepstreak-icon.png" alt="KeepStreak 앱 아이콘"></div>
-      <h3 class="app-name">KeepStreak</h3>
-      <p class="app-desc">의지를 숫자로 남기는 습관 챌린지. 매일 지켜낸 날을 연속 기록으로 보여줍니다</p>
+  <div class="app-row">
+    <a class="app-row-link" href="/blog/keepstreak/">
+      <img class="app-row-icon" src="/assets/images/keepstreak-icon.png" alt="KeepStreak 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">KeepStreak</span>
+        <span class="app-desc">의지를 숫자로 남기는 습관 챌린지. 매일 지켜낸 날을 연속 기록으로 보여줍니다</span>
+      </span>
     </a>
     <div class="app-actions">
       <a class="app-store-link" href="https://apps.apple.com/kr/app/keepstreak/id6789895813" target="_blank">App Store</a>
@@ -52,11 +60,13 @@ description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습�
     </div>
   </div>
 
-  <div class="app-card">
-    <a class="app-card-link" href="/blog/chagoklog/">
-      <div class="app-icon"><img src="/assets/images/chagoklog-icon.png" alt="차곡로그 앱 아이콘"></div>
-      <h3 class="app-name">차곡로그</h3>
-      <p class="app-desc">주유 기록이 <b>차</b>곡<b>차</b>곡 쌓이는 차(車)계부. 주유소에서 몇 초면 끝나는, 세상에서 가장 빠른 주유 기록.</p>
+  <div class="app-row">
+    <a class="app-row-link" href="/blog/chagoklog/">
+      <img class="app-row-icon" src="/assets/images/chagoklog-icon.png" alt="차곡로그 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">차곡로그</span>
+        <span class="app-desc">주유 기록이 <b>차</b>곡<b>차</b>곡 쌓이는 차(車)계부. 주유소에서 몇 초면 끝나는, 세상에서 가장 빠른 주유 기록.</span>
+      </span>
     </a>
     <div class="app-actions">
       <a class="app-store-link" href="https://apps.apple.com/kr/app/%EC%B0%A8%EA%B3%A1%EB%A1%9C%EA%B7%B8/id6789885380" target="_blank">App Store</a>
@@ -64,15 +74,51 @@ description: 음악 플레이어 Riffle, 월간 지출 관리 지출달력, 습�
     </div>
   </div>
 
-  <div class="app-card">
-    <a class="app-card-link" href="/blog/kkak/">
-      <div class="app-icon"><img src="/assets/images/kkak-icon.png" alt="딸깍줍줍 앱 아이콘"></div>
-      <h3 class="app-name">딸깍줍줍</h3>
-      <p class="app-desc">앱테크 앱들의 출석체크·만보기·룰렛을 아침·점심·저녁에 알려주고, 한 화면에서 딸깍 눌러 다녀오는 리마인더</p>
+  <div class="app-row">
+    <a class="app-row-link" href="/blog/kkak/">
+      <img class="app-row-icon" src="/assets/images/kkak-icon.png" alt="딸깍줍줍 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">딸깍줍줍</span>
+        <span class="app-desc">앱테크 앱들의 출석체크·만보기·룰렛을 아침·점심·저녁에 알려주고, 한 화면에서 딸깍 눌러 다녀오는 리마인더</span>
+      </span>
     </a>
     <div class="app-actions">
       <a class="app-store-link" href="https://apps.apple.com/kr/app/%EB%94%B8%EA%B9%8D%EC%A4%8D%EC%A4%8D/id6799540360" target="_blank">App Store</a>
       <a class="app-support" href="/kkak/">고객지원</a>
+    </div>
+  </div>
+
+</div>
+
+### Mac
+
+<div class="app-list">
+
+  <div class="app-row">
+    <a class="app-row-link" href="https://github.com/papig-dev/jjokview" target="_blank">
+      <img class="app-row-icon" src="/assets/images/jjokview-icon.png" alt="쪽뷰 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">쪽뷰</span>
+        <span class="app-desc">만화·웹툰 뷰어. 압축 파일이나 폴더를 풀지 않고 바로 열고, 한쪽·두쪽·세로 스크롤로 봅니다. 흐린 스캔은 선명하게.</span>
+      </span>
+    </a>
+    <div class="app-actions">
+      <a class="app-store-link" href="https://github.com/papig-dev/jjokview/releases/latest" target="_blank">다운로드</a>
+      <a class="app-support" href="https://github.com/papig-dev/jjokview" target="_blank">GitHub</a>
+    </div>
+  </div>
+
+  <div class="app-row">
+    <a class="app-row-link" href="https://github.com/papig-dev/hwik" target="_blank">
+      <img class="app-row-icon" src="/assets/images/hwik-icon.png" alt="휙 앱 아이콘">
+      <span class="app-row-text">
+        <span class="app-name">휙</span>
+        <span class="app-desc">키보드로 빠르게 쓰는 맥 런처. 앱 실행, 계산, 클립보드 기록, 스니펫, 창 관리, 잠자기 방지를 한곳에서. 초성·한영 오타로도 찾습니다.</span>
+      </span>
+    </a>
+    <div class="app-actions">
+      <a class="app-store-link" href="https://github.com/papig-dev/hwik/releases/latest" target="_blank">다운로드</a>
+      <a class="app-support" href="https://github.com/papig-dev/hwik" target="_blank">GitHub</a>
     </div>
   </div>
 

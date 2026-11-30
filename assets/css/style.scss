@@ -3,125 +3,121 @@
 
 @import 'jekyll-theme-hacker';
 
-/* App cards
-*/
+/* App list — 얇은 가로 줄(아이콘 · 이름+설명 · 버튼). iPhone / Mac 구역으로 나눈다.
+   640px 이하에서는 버튼이 설명 아래로 내려간다. JS 불필요. */
 
-.app-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-  margin: 0 0 30px 0;
+.app-list {
+  margin: 0 0 24px 0;
 }
 
-@media (max-width: 640px) {
-  .app-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-.app-card {
-  position: relative;
+.app-row {
   display: flex;
-  flex-direction: column;
-  padding: 20px;
-  background: rgba(0, 0, 0, 0.35);
-  border: 1px solid rgba(181, 232, 83, 0.35);
+  align-items: center;
+  gap: 16px;
+  padding: 12px 14px;
+  margin: 8px 0;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(181, 232, 83, 0.18);
   border-radius: 8px;
-  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.app-card:hover {
+.app-row:hover {
   border-color: #b5e853;
-  transform: translateY(-2px);
-  box-shadow: 0 0 12px rgba(181, 232, 83, 0.15);
+  box-shadow: 0 0 12px rgba(181, 232, 83, 0.12);
 }
 
-.app-card .app-card-link {
+.app-row .app-row-link {
   display: flex;
-  flex-direction: column;
-  flex-grow: 1;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
   text-decoration: none;
   color: inherit;
 }
 
-.app-card .app-card-link:hover {
+.app-row .app-row-link:hover {
   text-decoration: none;
 }
 
-.app-card .app-card-link:hover .app-name {
+.app-row .app-row-link:hover .app-name {
   text-decoration: underline;
 }
 
-.app-card .app-icon {
-  font-size: 30px;
-  line-height: 1;
-  margin-bottom: 12px;
-}
-
-.app-card .app-icon img {
-  width: 56px;
-  height: 56px;
-  border-radius: 13px;
-  display: block;
+.app-row .app-row-icon {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 10px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
 }
 
-.app-card .app-name {
-  margin: 0 0 8px 0;
-  font-size: 20px;
+.app-row .app-row-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.app-row .app-name {
+  font-size: 16px;
   font-family: Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
   color: #b5e853;
   text-shadow: 0 0 5px rgba(181, 232, 83, 0.15);
 }
 
-.app-card .app-desc {
-  margin: 0 0 16px 0;
+.app-row .app-desc {
+  margin-top: 2px;
   color: #d0d0d0;
-  font-size: 14px;
-  line-height: 1.5;
-  flex-grow: 1;
+  font-size: 13px;
+  line-height: 1.45;
 }
 
-.app-card .app-actions {
+.app-row .app-actions {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
+  flex: none;
 }
 
-.app-card .app-store-link {
+.app-row .app-store-link {
   display: inline-block;
-  padding: 6px 14px;
+  padding: 4px 12px;
   background: rgba(181, 232, 83, 0.12);
   border: 1px solid rgba(181, 232, 83, 0.6);
   border-radius: 50px;
   color: #b5e853;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: bold;
   text-decoration: none;
   text-shadow: none;
+  white-space: nowrap;
 }
 
-.app-card .app-store-link:hover {
+.app-row .app-store-link:hover {
   background: rgba(181, 232, 83, 0.22);
 }
 
-.app-card .app-support {
+.app-row .app-support {
   color: #63c0f5;
-  font-size: 13px;
+  font-size: 12px;
   text-decoration: none;
+  white-space: nowrap;
 }
 
-.app-card .app-support:hover {
+.app-row .app-support:hover {
   text-decoration: underline;
 }
 
-.app-card .app-soon {
-  display: inline-block;
-  padding: 6px 14px;
-  border: 1px dashed #888;
-  border-radius: 50px;
-  color: #aaa;
-  font-size: 13px;
+@media (max-width: 640px) {
+  .app-row {
+    flex-wrap: wrap;
+  }
+
+  .app-row .app-actions {
+    width: 100%;
+    padding-left: 58px;
+  }
 }
 
 /* Bilingual (ko/en) content — controlled by html[data-lang] set in head-custom.html.
